@@ -1,0 +1,17 @@
+# RBU Bank ATM — Account Seed Data
+# Format: accountNumber|pinHash(SHA-256)|holderName|balance|isLocked
+# ──────────────────────────────────────────────────────────────────────────────
+# PIN hashes generated via Account.hashPIN(plainPin) → SHA-256 hex digest
+#
+#   ACC001 | PIN: 1234
+#   ACC002 | PIN: 5678
+#   ACC003 | PIN: 9999
+#   ACC004 | PIN: 1111
+#   ACC005 | PIN: 0000
+# ──────────────────────────────────────────────────────────────────────────────
+
+ACC001|03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4|Rudra Sharma|50000.00|false
+ACC002|ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f|Samruddhi S|75000.00|false
+ACC003|1d7f7abc18fcb43975065399b5d2e2e6f1947534bf70e4a78f1cef14b4e7e7e9|Esha Ghosh|30000.00|false
+ACC004|0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c|Samrudhi M|120000.00|false
+ACC005|9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0|Test User|1000.00|false

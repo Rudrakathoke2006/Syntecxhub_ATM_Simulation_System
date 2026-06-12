@@ -1,0 +1,9 @@
+out/
+logs/*.txt
+!logs/.gitkeep
+*.class
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
