@@ -261,3 +261,4 @@ Built as a production-quality Java project demonstrating:
 - ANSI terminal UI without external libraries
 
 **RBU Bank ATM Simulation v1.0** — Nagpur Branch
+Linkedin Post Link:https://www.linkedin.com/posts/rudrakathoke2006_java-atmsimulation-syntecxhub-share-7473219219749244929-29Dr/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFIY9BEBg9nIFFUf3IwqeQksLQdYPHLdrBI
